@@ -1,0 +1,17 @@
+### Getting Started
+There are a lot of neat things you can do with Ringo. Here are some of the API endpoints that will help you get started with harnessing the power of Xcode:
+* [/get-secure-tunnel](#)
+* [/build-sandbox](#)
+* [/create-project](#)
+* [/download-project/{ID_STRING}](#)
+* [/upload-project-zip](#)
+* [/clone-git-project](#)
+* [/update-project-contents](#)
+* [/get-project-contents](#)
+* [/add-image-xcasset](#)
+* [/get-image-xcassets](#)
+* [/add-file](#)
+* [/delete-file](#)
+* [/build-project](#)
+* [/get-project-details/{ID_STRING}](#)
+* [/create-ipa](#)
