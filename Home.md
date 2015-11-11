@@ -3,6 +3,6 @@ Ringo is a simple web server written in [Node.js](http://nodejs.org) that can al
 
 Currently, the Ringo core build server requires Mac hardware in order to run. However, [Swift is said to go open-source later this year](https://developer.apple.com/swift/blog/?id=29), and this hopefully will open some opportunities to get rid of the necessity of a Mac.
 
-**Need help installing the Ringo core build server?** *Check [this](#) out.*
+**Need help installing the Ringo core build server?** *Check [this](https://github.com/gmittal/ringo/wiki/Installation) out.*
 
-**Want to start hacking with Ringo?** *Check out the [docs](#).*
+**Want to start hacking with Ringo?** *Check out the [docs](https://github.com/gmittal/ringo/wiki/Documentation).*
