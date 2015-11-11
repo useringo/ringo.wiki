@@ -1,4 +1,4 @@
-## Installation 
+## Install Ringo
 Firstly, you're going to need to have Xcode installed on your Mac. Once you have that installed you're going to need the Xcode command line tools, which allow Ringo to interface with Xcode easily. Type the following into your command line to install them:
 
 ```$ xcode-select --install```
