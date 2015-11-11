@@ -4,7 +4,7 @@ There are a lot of neat things you can do with Ringo. Here are some of the API e
 * [/build-sandbox](#build-sandbox)
 * [/create-project](#create-project)
 * [/build-project](#build-project)
-* [/download-project/{ID_STRING}](#download-project)
+* [/download-project/:id](#download-project-id)
 * [/upload-project-zip](#upload-project-zip)
 * [/clone-git-project](#clone-git-project)
 * [/update-project-contents](#update-project-contents)
@@ -13,7 +13,7 @@ There are a lot of neat things you can do with Ringo. Here are some of the API e
 * [/get-image-xcassets](#get-image-xcassets)
 * [/add-file](#add-file)
 * [/delete-file](#delete-file)
-* [/get-project-details/{ID_STRING}](#get-project-details)
+* [/get-project-details/:id](#get-project-details-id)
 * [/create-ipa](#create-ipa)
 
 #### /get-secure-tunnel
@@ -28,7 +28,7 @@ There are a lot of neat things you can do with Ringo. Here are some of the API e
 #### /build-project
 "On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue; and equal blame belongs to those who fail in their duty through weakness of will, which is the same as saying through shrinking from toil and pain. These cases are perfectly simple and easy to distinguish. In a free hour, when our power of choice is untrammelled and when nothing prevents our being able to do what we like best, every pleasure is to be welcomed and every pain avoided. But in certain circumstances and owing to the claims of duty or the obligations of business it will frequently occur that pleasures have to be repudiated and annoyances accepted. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains."
 
-#### /download-project/{ID_STRING}
+#### /download-project/:id
 "On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue; and equal blame belongs to those who fail in their duty through weakness of will, which is the same as saying through shrinking from toil and pain. These cases are perfectly simple and easy to distinguish. In a free hour, when our power of choice is untrammelled and when nothing prevents our being able to do what we like best, every pleasure is to be welcomed and every pain avoided. But in certain circumstances and owing to the claims of duty or the obligations of business it will frequently occur that pleasures have to be repudiated and annoyances accepted. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains."
 
 #### /upload-project-zip
@@ -55,7 +55,7 @@ There are a lot of neat things you can do with Ringo. Here are some of the API e
 #### /delete-file
 "On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue; and equal blame belongs to those who fail in their duty through weakness of will, which is the same as saying through shrinking from toil and pain. These cases are perfectly simple and easy to distinguish. In a free hour, when our power of choice is untrammelled and when nothing prevents our being able to do what we like best, every pleasure is to be welcomed and every pain avoided. But in certain circumstances and owing to the claims of duty or the obligations of business it will frequently occur that pleasures have to be repudiated and annoyances accepted. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains."
 
-#### /get-project-details/{ID_STRING}
+#### /get-project-details/:id
 "On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue; and equal blame belongs to those who fail in their duty through weakness of will, which is the same as saying through shrinking from toil and pain. These cases are perfectly simple and easy to distinguish. In a free hour, when our power of choice is untrammelled and when nothing prevents our being able to do what we like best, every pleasure is to be welcomed and every pain avoided. But in certain circumstances and owing to the claims of duty or the obligations of business it will frequently occur that pleasures have to be repudiated and annoyances accepted. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains."
 
 #### /create-ipa
