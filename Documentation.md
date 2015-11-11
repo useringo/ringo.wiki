@@ -4,7 +4,7 @@ There are a lot of neat things you can do with Ringo. Here are some of the API e
 * [/build-sandbox](#build-sandbox)
 * [/create-project](#create-project)
 * [/build-project](#build-project)
-* [/download-project/:id](#download-project-id)
+* [/download-project/:id](#download-projectid)
 * [/upload-project-zip](#upload-project-zip)
 * [/clone-git-project](#clone-git-project)
 * [/update-project-contents](#update-project-contents)
@@ -13,7 +13,7 @@ There are a lot of neat things you can do with Ringo. Here are some of the API e
 * [/get-image-xcassets](#get-image-xcassets)
 * [/add-file](#add-file)
 * [/delete-file](#delete-file)
-* [/get-project-details/:id](#get-project-details-id)
+* [/get-project-details/:id](#get-project-detailsid)
 * [/create-ipa](#create-ipa)
 
 #### /get-secure-tunnel
