@@ -19,7 +19,7 @@ There are a lot of neat things you can do with Ringo. Here are some of the API e
 #### GET /get-secure-tunnel
 Get the URL of the ngrok tunnel created by the build server.
 
-|Parameters        |Description|
+|Parameters        |Details|
 |:------------- |:-------------| 
 | None      | No body necessary. |
 
@@ -36,22 +36,36 @@ Response:
 #### POST /build-sandbox
 Run Swift code.
 
-|Parameters        |Description|
+|Parameters        |Details|
 |:------------- |:-------------| 
 | code (required)     | The Swift code you would like to be executed by the build server. |
 
 Example Request:
 ```shell
-curl -H "Content-Type: application/json" -X POST -d '{"code":"print(\"Hello\");"}' http://localhost:3000/build-sandbox
+curl -H "Content-Type: application/json" -X POST -d '{"code":"print(2+2);"}' http://localhost:3000/build-sandbox
 ```
 Response:
 ```javascript
-Hello
+4
 ```
 
 
 #### POST /create-project
-"On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue; and equal blame belongs to those who fail in their duty through weakness of will, which is the same as saying through shrinking from toil and pain. These cases are perfectly simple and easy to distinguish. In a free hour, when our power of choice is untrammelled and when nothing prevents our being able to do what we like best, every pleasure is to be welcomed and every pain avoided. But in certain circumstances and owing to the claims of duty or the obligations of business it will frequently occur that pleasures have to be repudiated and annoyances accepted. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains."
+Create a new Xcode project from a SpriteKit Game, Master View Application, Single View Application, Page-based Application, or 
+
+|Parameters        |Details|
+|:------------- |:-------------| 
+| code (required)     | The Swift code you would like to be executed by the build server. |
+
+Example Request:
+```shell
+curl -H "Content-Type: application/json" -X POST -d '{"code":"print(2+2);"}' http://localhost:3000/build-sandbox
+```
+Response:
+```javascript
+4
+```
+
 
 #### POST /build-project
 "On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue; and equal blame belongs to those who fail in their duty through weakness of will, which is the same as saying through shrinking from toil and pain. These cases are perfectly simple and easy to distinguish. In a free hour, when our power of choice is untrammelled and when nothing prevents our being able to do what we like best, every pleasure is to be welcomed and every pain avoided. But in certain circumstances and owing to the claims of duty or the obligations of business it will frequently occur that pleasures have to be repudiated and annoyances accepted. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains."
