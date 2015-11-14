@@ -51,7 +51,7 @@ Response:
 
 
 #### POST /create-project
-Create a new Xcode project from a SpriteKit Game, Master Detail Application, Single View Application, Page-based Application, or Tabbed Application. 
+Create a new Xcode project from a SpriteKit Game, Master Detail Application, Single View Application, Page-based Application, or Tabbed Application. Returns a unique project ID string which can be used later on to make changes or build the project.
 
 |Parameters        |Details|
 |:------------- |:-------------| 
@@ -60,11 +60,11 @@ Create a new Xcode project from a SpriteKit Game, Master Detail Application, Sin
 
 Example Request:
 ```shell
-curl -H "Content-Type: application/json" -X POST -d '{"code":"print(2+2);"}' http://localhost:3000/build-sandbox
+curl -H "Content-Type: application/json" -X POST -d '{"projectName":"TestProject", "template":"game"}' http://localhost:3000/create-project
 ```
 Response:
 ```javascript
-4
+{"uid":"K37PLSW5-7SxmTfsSDo"}
 ```
 
 
