@@ -51,11 +51,12 @@ Response:
 
 
 #### POST /create-project
-Create a new Xcode project from a SpriteKit Game, Master View Application, Single View Application, Page-based Application, or 
+Create a new Xcode project from a SpriteKit Game, Master Detail Application, Single View Application, Page-based Application, or Tabbed Application. 
 
 |Parameters        |Details|
 |:------------- |:-------------| 
-| code (required)     | The Swift code you would like to be executed by the build server. |
+| projectName (required)     | What would you like to call your project? |
+| template (required)   | Set to either game, mda, sva, pba, or ta | 
 
 Example Request:
 ```shell
