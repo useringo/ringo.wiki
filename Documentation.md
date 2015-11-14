@@ -1,23 +1,32 @@
 ### Getting Started
 There are a lot of neat things you can do with Ringo. Here are some of the API endpoints that will help you get started with harnessing the power of Xcode:
-* [/get-secure-tunnel](#get-secure-tunnel)
-* [/build-sandbox](#build-sandbox)
-* [/create-project](#create-project)
-* [/build-project](#build-project)
-* [/download-project/:id](#download-projectid)
-* [/upload-project-zip](#upload-project-zip)
-* [/clone-git-project](#clone-git-project)
-* [/update-project-contents](#update-project-contents)
-* [/get-project-contents](#get-project-contents)
-* [/add-image-xcasset](#add-image-xcasset)
-* [/get-image-xcassets](#get-image-xcassets)
-* [/add-file](#add-file)
-* [/delete-file](#delete-file)
-* [/get-project-details/:id](#get-project-detailsid)
-* [/create-ipa](#create-ipa)
+* [GET /get-secure-tunnel](#get-secure-tunnel)
+* [POST /build-sandbox](#build-sandbox)
+* [POST /create-project](#create-project)
+* [POST /build-project](#build-project)
+* [GET /download-project/:id](#download-projectid)
+* [POST /upload-project-zip](#upload-project-zip)
+* [POST /clone-git-project](#clone-git-project)
+* [POST /update-project-contents](#update-project-contents)
+* [POST /get-project-contents](#get-project-contents)
+* [POST /add-image-xcasset](#add-image-xcasset)
+* [POST /get-image-xcassets](#get-image-xcassets)
+* [POST /add-file](#add-file)
+* [POST /delete-file](#delete-file)
+* [GET /get-project-details/:id](#get-project-detailsid)
+* [POST /create-ipa](#create-ipa)
 
-#### /get-secure-tunnel
-"On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue; and equal blame belongs to those who fail in their duty through weakness of will, which is the same as saying through shrinking from toil and pain. These cases are perfectly simple and easy to distinguish. In a free hour, when our power of choice is untrammelled and when nothing prevents our being able to do what we like best, every pleasure is to be welcomed and every pain avoided. But in certain circumstances and owing to the claims of duty or the obligations of business it will frequently occur that pleasures have to be repudiated and annoyances accepted. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains."
+#### GET /get-secure-tunnel
+Short description goes here.
+
+| Parameters        | Description|
+| ------------- |-------------| 
+| col 3 is      | right-aligned |
+| col 2 is      | centered      |
+| zebra stripes | are neat      |
+
+```Example Request Goes Here```
+```Example Response Goes Here```
 
 #### /build-sandbox
 "On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue; and equal blame belongs to those who fail in their duty through weakness of will, which is the same as saying through shrinking from toil and pain. These cases are perfectly simple and easy to distinguish. In a free hour, when our power of choice is untrammelled and when nothing prevents our being able to do what we like best, every pleasure is to be welcomed and every pain avoided. But in certain circumstances and owing to the claims of duty or the obligations of business it will frequently occur that pleasures have to be repudiated and annoyances accepted. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains."
