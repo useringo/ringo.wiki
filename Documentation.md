@@ -51,7 +51,7 @@ Response:
 
 
 #### POST /create-project
-Create a new Xcode project from a SpriteKit Game, Master Detail Application, Single View Application, Page-based Application, or Tabbed Application. Returns a unique project ID string which can be used later on to make changes or build the project.
+Create a new Xcode project from a [SpriteKit Game](https://github.com/useringo/ringoTemplate), [Master Detail Application](https://github.com/useringo/ringoMDATemplate), [Single View Application](https://github.com/useringo/ringoSVATemplate), [Page-based Application](https://github.com/useringo/ringoPBATemplate), or [Tabbed Application](https://github.com/useringo/ringoTATemplate) template. Returns a unique project ID string which can be used later on to make changes or build the project.
 
 |Parameters        |Details|
 |:------------- |:-------------| 
