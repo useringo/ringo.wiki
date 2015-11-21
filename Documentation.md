@@ -149,11 +149,11 @@ Saves project files with updated content. Assumes that user has already made a r
 
 Example Request:
 ```shell
-curl -H "Content-Type: application/json" -X POST -d '{"url":"https://github.com/JakeLin/ChineseZodiac"}' http://localhost:3000/clone-git-project
+curl -H "Content-Type: application/json" -X POST -d '{"id":"K3SJdCHjEPceNZ6q-er", "files":[{"name": "AppDelegate.swift", "data":"..."}, {"name":"GameScene.swift", "data":"...", ...]}' http://localhost:3000/update-project-contents
 ```
 Response:
 ```javascript
-{"uid": "K3SJdCHjEPceNZ6q-er"}
+Complete
 ```
 
 
