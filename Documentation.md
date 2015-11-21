@@ -178,13 +178,28 @@ Response:
   {"name":"GameScene.swift","data":"..."},
   {"name":"GameViewController.swift","data":"..."},
   {"name":"Info.plist","data":"..."},
-  {"count" : 6}
+  {"count": 6}
 }
 ```
 
 =======
 #### POST /add-image-xcasset
-"On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue; and equal blame belongs to those who fail in their duty through weakness of will, which is the same as saying through shrinking from toil and pain. These cases are perfectly simple and easy to distinguish. In a free hour, when our power of choice is untrammelled and when nothing prevents our being able to do what we like best, every pleasure is to be welcomed and every pain avoided. But in certain circumstances and owing to the claims of duty or the obligations of business it will frequently occur that pleasures have to be repudiated and annoyances accepted. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains."
+Adds a new Xcode image asset to the project asset catalog.
+
+|Parameters        |Details|
+|:------------- |:-------------| 
+| id (required)     | Unique project ID returned when project is initially uploaded, created, or cloned.|
+| assetName (required) | Name of the new image asset (used for reference purposes later on within the project code) |
+| file (required) | Base64-encoded string of a PNG file |
+
+Example Request:
+```shell
+curl -H "Content-Type: application/json" -X POST -d '{"id":"K3gNlOOXu3P9xO80CmJ", "assetName": "myAwesomeImage", "file":"..."}' http://localhost:3000/add-image-xcasset
+```
+Response:
+```javascript
+{"Success": "Image xcasset successfully added."}
+```
 
 ========
 #### POST /get-image-xcassets
