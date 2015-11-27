@@ -171,7 +171,7 @@ curl -H "Content-Type: application/json" -X POST -d '{"id":"K3gNlOOXu3P9xO80CmJ"
 ```
 Response:
 ```javascript
-{
+[
   {"name":"AppDelegate.swift","data":"..."},
   {"name":"Base.lproj/LaunchScreen.storyboard","data":"..."},
   {"name":"Base.lproj/Main.storyboard","data":"..."},
@@ -179,7 +179,7 @@ Response:
   {"name":"GameViewController.swift","data":"..."},
   {"name":"Info.plist","data":"..."},
   {"count": 6}
-}
+]
 ```
 
 =======
