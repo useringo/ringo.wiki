@@ -22,4 +22,4 @@ Once all of that is complete, it should be fairly easy to get the server running
 
 The server should spit out an ngrok localhost tunnel which should allow you to access the server externally, allowing you to get up and running with hacking it.
 
-**Check out the [docs](/Documentation) for more information on getting started with using Ringo's API.**
+**Check out the [docs](../wiki/Documentation) for more information on getting started with using Ringo's API.**
